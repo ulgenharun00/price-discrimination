@@ -1,0 +1,2 @@
+# Quantitative Analysis of Third Degree Price Discrimination and Its Impact on Market Share in a Duopolistic Competition
+- https://languid-macaroni-dd0.notion.site/Quantitative-Analysis-of-Third-Degree-Price-Discrimination-and-Its-Impact-on-Market-Share-in-a-Duopo-2d1a8260f84e80638d88cc81ddd388c4?source=copy_link
